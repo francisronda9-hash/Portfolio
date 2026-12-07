@@ -1,0 +1,338 @@
+/* Local fonts keep the desktop available offline. */
+@font-face {font-family:Pixel;src:url(../assets/fonts/pixelify.ttf);font-weight:400 700;font-display:swap}
+@font-face {font-family:DM;src:url(../assets/fonts/dm-regular.ttf);font-weight:400;font-display:swap}
+@font-face {font-family:DM;src:url(../assets/fonts/dm-bold.ttf);font-weight:700;font-display:swap}
+:root {
+  --ink:#191d42; --bar:#212753; --paper:#fff8e6; --butter:#ffdf72; --coral:#ff8269;
+  --shade:#c6bdaf; --pixel:Pixel,monospace; --body:DM,system-ui,sans-serif;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0;color:var(--ink);background-color:var(--butter);font:16px/1.5 var(--body);
+  background-image:radial-gradient(#dfb53977 .9px,transparent 1.4px),radial-gradient(#fff3b488 1.5px,transparent 2px);
+  background-size:9px 9px,13px 13px;background-position:0 0,3px 5px;min-height:100svh;display:flex;flex-direction:column}
+a {color:inherit;text-decoration:none}
+button {color:inherit;cursor:pointer}
+button,a,input,textarea {touch-action:manipulation}
+button,input,textarea {font:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible {outline:3px dashed #a73527;outline-offset:3px}
+::selection {background:var(--coral);color:var(--ink)}
+.skip:not(:focus) {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.skip:focus {position:fixed;z-index:9;background:var(--paper);padding:8px}
+header {background:#292b3c;color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:8px clamp(16px,3.1vw,58px);gap:12px;border-bottom:3px solid #f3c955}
+.brand {display:flex;align-items:center;gap:18px;font:600 clamp(18px,2vw,31px)/1.2 var(--pixel)}
+.brand b {font:700 1.35em/.98 var(--pixel);letter-spacing:-.13em;padding-right:19px;border-right:2px solid var(--paper);text-shadow:2px 2px #b95044}
+.header-cv {font:500 15px var(--pixel);padding:6px 0}
+.header-cv:hover,.folder-status a:hover,.pages a:not(.btn):hover {text-decoration:underline}
+.desktop {flex:1;display:grid;grid-template-columns:minmax(0,.38fr) minmax(0,.62fr);align-items:center;gap:clamp(20px,2.2vw,40px);width:min(94%,1510px);margin:0 auto;padding:clamp(34px,5.5vh,90px) 0}
+.window {background:var(--paper);border:3px solid var(--ink);border-radius:9px;padding:4px;box-shadow:inset -3px -3px var(--shade),inset 2px 2px #fff,5px 6px 0 #5b482d75;overflow:hidden}
+.caption {background:var(--bar);color:var(--paper);display:flex;align-items:center;gap:10px;padding:5px 7px 5px 12px;font:600 clamp(17px,1.95vw,30px)/1.25 var(--pixel);border-bottom:3px solid var(--ink)}
+.caption .ridges {flex:1}
+.chrome,.toolbar button,.btn,.filter-btn,.tech-item {display:inline-flex;align-items:center;justify-content:center;background:var(--paper);border:2px solid var(--ink);border-radius:2px;box-shadow:inset 2px 2px white,inset -2px -2px var(--shade)}
+.chrome,.toolbar button {font:bold 23px/1 var(--pixel);color:var(--ink);min-width:32px;height:30px}
+.chrome:hover,.toolbar button:hover,.btn:hover,.filter-btn:hover {background:#ffe2ac}
+.close {background:var(--coral)}
+.profile-body {display:grid;justify-items:center;text-align:center;padding:clamp(18px,2vw,38px) 8px clamp(22px,2vw,38px)}
+.portrait-link {display:block;width:min(74%,clamp(160px,21vw,322px));position:relative}
+.portrait-link img {display:block;width:100%;height:auto;image-rendering:pixelated;transform:translate(var(--dx,0),var(--dy,0));filter:drop-shadow(3px 5px 0 #cfc7bb)}
+.rays {position:absolute;right:6%;top:12%;width:32px;height:30px;background:var(--coral);clip-path:polygon(4% 35%,22% 0,37% 8%,17% 41%,76% 14%,87% 27%,28% 55%,100% 67%,98% 84%,21% 68%,9% 85%,4% 70%)}
+h1,h2,h3,.taskbar,.dialog-nav,.folder-status,.address,.btn {font-family:var(--pixel)}
+h1 {font-size:clamp(42px,4.6vw,78px);line-height:.97;letter-spacing:-.045em;margin:14px 0 6px}
+h1 em {color:#b83b2d;font-style:normal}
+.profile-body>p {font:500 clamp(16px,1.65vw,26px)/1.25 var(--pixel);margin:4px 0}
+.toolbar {display:flex;align-items:center;gap:7px;padding:13px 11px;border-bottom:2px solid #8e8990}
+.toolbar button {width:36px}
+.address {display:flex;align-items:center;gap:9px;flex:1;min-width:0;background:#f7efdd;border:2px solid var(--ink);padding:1px 8px;height:31px}
+.folder-mini {position:relative;background:#ffd462;width:20px;height:13px;border:2px solid var(--ink);display:inline-block}
+.folder-mini:before {content:"";position:absolute;left:-2px;top:-5px;width:9px;height:3px;background:#ffd462;border:2px solid var(--ink);border-bottom:0}
+.tiles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(11px,2vw,32px);padding:clamp(19px,3vw,52px) clamp(14px,2.6vw,42px)}
+.tile {display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:var(--paper);border:3px solid var(--ink);border-radius:8px;padding:clamp(10px,1.3vw,22px);min-height:clamp(186px,23vw,382px);transition:box-shadow .15s,transform .15s}
+.tile:hover,.tile:focus-visible {transform:translate(-2px,-3px);box-shadow:4px 5px var(--ink)}
+.tile img {display:block;width:100%;aspect-ratio:322/275;object-fit:contain;mix-blend-mode:multiply}
+.tile strong {font:700 clamp(17px,2.1vw,36px)/1.08 var(--pixel);margin-top:8px;overflow-wrap:anywhere}
+.folder-status {display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;padding:8px 14px;border-top:1px solid #b4aa9b}
+footer {background:var(--paper);border-top:3px solid var(--ink);border-bottom:2px solid var(--ink);padding:7px 3%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.taskbar,.dialog-nav {display:flex;gap:5px;align-items:center}
+.taskbar a,.dialog-nav a {display:flex;align-items:center;gap:8px;padding:5px 11px;border:1px solid transparent;font-size:clamp(15px,1.45vw,23px)}
+.taskbar a:hover,.dialog-nav a:hover,.taskbar a[aria-current],.dialog-nav a[aria-current] {background:var(--coral);border-color:var(--ink)}
+.nav-icon {font:700 19px/1 var(--pixel)}
+.availability {font:14px var(--pixel);display:flex;align-items:center;gap:8px}
+.availability i {width:7px;height:7px;background:#366c43}
+
+/* Each taskbar destination opens a keyboard-accessible native dialog. */
+dialog.window {position:fixed;margin:auto;color:var(--ink);width:min(940px,94vw);max-width:94vw;max-height:91svh}
+dialog[open] {display:flex;flex-direction:column}
+dialog::backdrop {background:#1c1c3390}
+dialog .caption {flex:none;font-size:21px}
+.scroller {overflow:auto;overscroll-behavior:contain;min-height:0}
+.reading-meter {position:sticky;top:0;height:3px;background:var(--coral);transform:scaleX(0);transform-origin:left;z-index:1}
+.pages {padding:clamp(18px,3vw,40px);line-height:1.55}
+.pages h2 {font-size:clamp(32px,4.2vw,58px);line-height:1.02;letter-spacing:-.04em;margin:0 0 14px}
+.pages h3 {font-size:22px;line-height:1.12;margin:0 0 7px}
+.pages p {margin:0 0 16px;max-width:70ch}
+.pages p,.pages a {overflow-wrap:anywhere}
+.btn,.filter-btn {gap:7px;padding:8px 13px;color:var(--ink);font-weight:600}
+.btn.coral,.btn--submit,.filter-btn[aria-pressed=true] {background:var(--coral)}
+.dialog-nav {flex:none;border-top:2px solid var(--ink);padding:5px;flex-wrap:wrap}
+.dialog-nav a {font-size:16px;padding:4px 9px}
+.bio-layout,.contact-grid,.case-top {display:grid;grid-template-columns:.8fr 1.4fr;gap:24px;align-items:start}
+.real-photo {width:100%;height:220px;object-fit:contain;object-position:bottom;background:#ffdf8e;border:2px solid var(--ink)}
+.values-grid,.library,.facts {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.value-card,.timeline-card,.skill-spotlight,.project-item,.facts>div {padding:16px;border:2px solid var(--ink);background:#fffaf0}
+.value-card p,.timeline-card p:last-child,.project-item p:last-child {margin:0}
+.value-icon {display:block;color:#a63c32;font-size:21px;margin-bottom:6px}
+.skills-rows {display:grid;gap:10px}
+.skill-group {border:2px solid var(--ink)}
+.skill-group-title {display:flex;justify-content:space-between;width:100%;align-items:center;text-align:left;background:#f1e4c8;color:var(--ink);border:0;padding:9px 12px;font:600 19px var(--pixel)}
+.skill-group.is-collapsed .skill-group-body {display:none}
+.skills-list,.filter-bar {display:flex;flex-wrap:wrap;gap:8px}
+.skills-list {padding:10px}
+.tech-item {gap:6px;padding:4px 8px;font-size:14px}
+.tech-item[aria-pressed=true] {background:#ffcf9a}
+.tech-mark {background:var(--tech-bg);color:var(--tech-color);padding:1px 4px;font:600 15px var(--pixel)}
+.skill-spotlight {display:flex;gap:18px;align-items:start;margin:15px 0}
+.skill-spotlight-mark {padding:8px;font:700 24px var(--pixel);background:var(--butter)}
+.skill-spotlight-index,.timeline-dot {display:none}
+.eyebrow,.timeline-heading,.project-type,.fact-label,.contact-item>div>span {font:600 14px var(--pixel);text-transform:uppercase;letter-spacing:.04em;color:#704b37}
+.skill-spotlight .eyebrow {margin-bottom:5px}
+.text-link,.contact-link,.backlink {text-decoration:underline;text-underline-offset:3px}
+.timeline-heading {margin:22px 0 8px}
+.timeline-card {display:flex;align-items:center;gap:18px;margin-bottom:10px}
+.timeline-symbol {width:60px;flex:none;text-align:center;font:600 28px var(--pixel)}
+.timeline-symbol img {width:100%;height:auto}
+.time-badge {display:inline-block;background:var(--butter);padding:1px 7px;font:14px var(--pixel);margin-bottom:6px}
+.contact-grid {grid-template-columns:1fr 1fr}
+.contact-item {display:flex;align-items:start;gap:10px}
+.contact-icon {width:28px;flex:none;text-align:center;font:700 18px var(--pixel);background:var(--butter)}
+.contact-saying {font-style:italic}
+.form-row {margin-bottom:12px}
+label {display:block;font-weight:700}
+input,textarea {width:100%;background:#fffcf5;border:2px solid var(--ink);padding:8px;color:var(--ink)}
+.form-helper {font-size:13px}
+.project-item {display:block}
+.project-item:hover {box-shadow:3px 3px var(--ink)}
+.project-item img,.case-top img {width:100%;display:block;border:1px solid var(--ink)}
+.project-item .project-type {display:block;margin:10px 0 4px}
+.project-item p {font-size:15px}
+.case-top {grid-template-columns:1.15fr 1fr}
+.facts {margin:0;grid-template-columns:1fr;gap:6px}.facts>div {padding:8px 12px}
+.fact-label {display:block}
+.case-body {margin-top:20px}
+.backlink {display:inline-block;margin-bottom:17px}
+/* Native-resolution cursor images retain their hotspots in dialogs and across windows. */
+.cursor-ring {display:none;pointer-events:none}
+@media(hover:hover) and (pointer:fine){
+  html,body,dialog {cursor:url(../assets/cursors/arrow.png) 2 2,default}
+  a[href],button,summary {cursor:url(../assets/cursors/hand.png) 9 1,pointer}
+  input,textarea {cursor:url(../assets/cursors/text.png) 15 15,text}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .tracking .cursor-ring.active {display:block;position:fixed;z-index:6;left:0;top:0;margin:25px 0 0 19px;padding:1px 4px;background:var(--paper);border:1px solid var(--ink);box-shadow:2px 2px var(--ink);font:12px var(--pixel)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .profile,.folder,dialog[open] {animation:boot .32s ease-out backwards}
+  .folder {animation-delay:.09s}
+  @keyframes boot {from{opacity:0;translate:0 8px}}
+  .cursor-ring.pulse {animation:pulse .3s ease-out}
+  @keyframes pulse {50%{scale:1.18}}
+}
+@media(max-width:780px){
+  .availability {display:none}.taskbar {width:100%;justify-content:space-between}
+  .desktop {width:95%;gap:15px}.tiles {gap:9px;padding:16px 10px}
+  .tile {min-height:170px;padding:5px}.caption {padding-left:7px}
+}
+@media(max-width:620px){
+  header {padding:9px 13px}.brand {gap:9px}.brand b {padding-right:9px}
+  .header-cv {font-size:13px}.desktop {width:calc(100% - 28px);display:flex;flex-direction:column;justify-content:center;gap:17px;padding:18px 0}
+  .desktop>.window {width:100%}.profile-body {grid-template-columns:34% 1fr;column-gap:10px;align-items:end;text-align:left;justify-items:start;padding:12px}
+  .portrait-link {width:100%;grid-row:span 2;align-self:center}.rays {display:none}
+  h1 {font-size:clamp(32px,9.5vw,56px);margin:0}.profile-body>p {align-self:start;font-size:15px}
+  .caption {font-size:18px}.chrome,.toolbar button {min-width:33px;height:28px}
+  .toolbar {padding:8px}.tiles {gap:12px;padding:14px}.tile {min-height:150px;padding:8px}.tile img {max-height:145px}.tile strong {font-size:19px}
+  footer {padding:4px 2px;position:sticky;bottom:0;z-index:2}.taskbar {gap:0}
+  .taskbar a {flex:1;flex-direction:column;gap:1px;padding:4px 0;font-size:12px;min-width:0}
+  .taskbar .nav-icon {font-size:17px}
+  .dialog-nav {gap:1px;justify-content:space-around}.dialog-nav a {font-size:12px;padding:4px 3px}.dialog-nav .nav-icon {display:none}
+  .bio-layout,.contact-grid,.case-top {grid-template-columns:1fr;gap:15px}.real-photo {width:140px;height:140px}
+  .values-grid,.library {grid-template-columns:1fr}.timeline-symbol {width:36px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+body.has-window {overflow:hidden}
+/* Blend the two cover illustrations into their cream icon tiles. */
+.tile img[src$=".webp"] {filter:brightness(1.065) saturate(.97);mix-blend-mode:darken}
+.skill-shelf {position:relative;overflow:hidden;background:var(--butter);border:2px solid var(--ink);margin:16px 0;font:600 17px var(--pixel)}
+.skill-strip {display:flex;width:max-content;padding-block:7px;animation:shelf 20s linear infinite}
+.skill-strip span {white-space:pre;padding-right:8px}
+.skill-shelf.paused .skill-strip {animation-play-state:paused}
+.pause {position:absolute;inset:0 0 0 auto;background:var(--paper);border:0;border-left:2px solid var(--ink);font:15px var(--pixel)}
+@keyframes shelf {to{transform:translateX(-25%)}}
+@media(prefers-reduced-motion:reduce){.skill-shelf{display:none}}
+@media(prefers-reduced-motion:no-preference){
+  h1 em {display:inline-block;animation:boot .32s .13s ease-out backwards}
+  .scroller {scroll-behavior:smooth}
+}
+
+/* The desktop holds app shortcuts, while the taskbar switches running windows. */
+.sr-only {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.launchpad {min-width:0}
+.launchpad h2 {font:inherit;margin:0}
+.app-icon {width:28px;height:28px;object-fit:contain;image-rendering:pixelated;flex:none}
+.launcher-path {display:flex;align-items:center;gap:12px;border-block:1px solid #a59ba0;margin:9px 10px 0;padding:7px 10px;background:#f7edd6;font:15px var(--pixel)}
+.shortcuts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:clamp(20px,2.3vw,36px)}
+.shortcut {min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:2px solid transparent;text-align:center;padding:8px 3px;font:600 clamp(17px,1.7vw,25px)/1.1 var(--pixel)}
+.shortcut .app-icon {width:clamp(52px,5.8vw,86px);height:auto;filter:drop-shadow(3px 4px 0 #43396530)}
+.shortcut:hover,.shortcut:focus-visible {background:#fff0bd;border:2px dashed var(--ink)}
+footer {position:sticky;bottom:0;z-index:30}
+.taskbar .task,.desktop-task {position:relative}
+.taskbar .task.running {border:1px solid var(--ink);box-shadow:inset 1px 1px #fff;background:#f3e6cb}
+.taskbar .task.current,.taskbar .task:hover {background:var(--coral)}
+.taskbar .task.running::after {content:"";position:absolute;width:4px;height:4px;bottom:2px;right:2px;background:var(--ink)}
+.taskbar .app-icon {width:23px;height:23px}
+.desktop-task b {color:var(--paper);background:var(--ink);padding:2px 5px;font:700 15px var(--pixel);letter-spacing:-.1em}
+.desktop-task {border-right:1px solid var(--ink)!important}
+
+.app-window {position:fixed;left:max(8px,calc(50vw - 378px));top:max(62px,10vh);display:flex;flex-direction:column;width:min(760px,90vw);height:min(610px,calc(100dvh - 140px));min-height:0;max-height:calc(100dvh - 128px);box-shadow:5px 6px 0 #5b482d54,inset -3px -3px var(--shade)}
+#app-about {left:max(6px,calc(50vw - 445px));top:max(60px,8vh)}
+#app-skills {left:max(8px,calc(50vw - 335px));top:max(65px,12vh)}
+#app-contact {left:max(8px,calc(50vw - 300px));top:max(70px,13vh)}
+.app-window:focus {outline:none}
+.app-window.front {box-shadow:7px 8px 0 #5b482d78,inset -3px -3px var(--shade)}
+.app-window .app-title {background:#565870;font-size:20px;cursor:move;touch-action:none;user-select:none;flex:none;gap:6px}
+.app-window.front .app-title {background:var(--bar)}
+.app-title>span:first-of-type {min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-title .chrome {flex:none;width:31px;height:28px;min-width:0;font:700 20px/1 var(--pixel)}
+.app-title .app-icon {width:22px;height:22px}
+.app-window .scroller {flex:1;scroll-behavior:smooth}
+.app-window .pages {padding:clamp(14px,2.6vw,34px)}
+.app-window .pages:has(#work-folder:not([hidden])) {padding:0}
+.app-window .tile {min-height:170px;max-height:250px}
+.app-window .tile img {max-height:165px}
+.app-window .tiles {padding:20px;gap:16px}
+.app-window .tile strong {font-size:clamp(18px,2vw,28px)}
+.app-window.maximized {inset:clamp(50px,7vh,72px) 10px 63px!important;width:auto;height:auto;max-height:none}
+.app-window.maximized .pages {max-width:1050px;margin-inline:auto}
+.app-window.maximized .app-title {cursor:default}
+@media(min-width:681px) and (max-width:1000px) {
+  .app-window,#app-about,#app-skills,#app-contact {left:5vw}
+}
+@media(max-width:680px) {
+  .app-window,.app-window.maximized,#app-about,#app-skills,#app-contact {inset:6px 6px 64px!important;width:auto;max-width:none;height:auto;max-height:none}
+  .app-window .app-title {cursor:default}
+  .app-title .maximize {display:none}
+  .taskbar a,.taskbar .task {font-size:12px}
+  .taskbar .app-icon {width:21px;height:21px}
+  .launchpad .app-icon {width:26px;height:26px}
+  .shortcuts {padding:12px;gap:3px}
+  .shortcut {font-size:16px;gap:4px}
+  .shortcut .app-icon {width:49px;height:49px}
+  .launchpad .folder-status {font-size:12px}
+}
+@media(max-height:500px) and (min-width:681px) {
+  .app-window,#app-about,#app-skills,#app-contact {top:4px;max-height:calc(100dvh - 62px);height:calc(100dvh - 62px)}
+}
+
+/* A short startup sequence. Escape and the skip button enter the desktop immediately. */
+.boot {inset:0;border:0;margin:0;background:radial-gradient(ellipse at 50% 40%,#343766,#14162f 75%);color:var(--paper);width:100vw;height:100dvh;max-width:none;max-height:none;text-align:center}
+.boot[open] {display:grid;place-items:center}
+.boot::backdrop {background:var(--ink)}
+.boot-console {width:min(330px,85vw);font-family:var(--pixel)}
+.boot-mark {position:relative;width:90px;height:72px;margin:0 auto 29px;background:var(--paper);border:5px solid #0b0e26;box-shadow:4px 4px #8580ae,inset -5px -5px #c9b9aa;padding:7px}
+.boot-mark:after {content:"";position:absolute;top:100%;left:27px;width:28px;height:10px;background:#e9dbb9;box-shadow:-10px 8px #e9dbb9,10px 8px #e9dbb9}
+.boot-mark span {display:grid;place-items:center;height:100%;background:#252b55;color:#ffdc7c;font-size:25px}
+.boot h2 {margin:0;font:700 50px/1.1 var(--pixel);letter-spacing:-2px}
+.boot h2 span {color:var(--coral)}
+.boot p {color:#e3e0ef;margin:10px 0 20px}
+.boot-track {margin:auto;width:220px;border:2px solid var(--paper);padding:3px}
+.boot-track i {display:block;height:10px;background:repeating-linear-gradient(to right,var(--butter) 0 10px,transparent 10px 14px);animation:start-up 1.55s steps(16,end) both;transform-origin:left}
+.boot button {margin-top:22px;background:transparent;color:var(--paper);border:0;text-decoration:underline;text-underline-offset:4px;font:16px var(--pixel);padding:8px}
+@keyframes start-up {from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@media(prefers-reduced-motion:no-preference){.app-window:not([hidden]){animation:boot .16s ease-out}}
+@media(prefers-reduced-motion:reduce){.app-window .scroller{scroll-behavior:auto}}
+.system-actions,.power-actions,.power-button {display:flex;align-items:center;gap:12px}
+.power-button {background:var(--coral);border:2px solid #0f1230;box-shadow:inset 1px 1px #ffb99a,2px 2px #0f1230;color:var(--ink);padding:5px 10px;gap:7px;font:600 16px var(--pixel)}
+.power-button:hover {background:#ffab88}
+.power-confirm {padding:4px;width:min(370px,90vw);color:var(--ink)}
+.power-content {padding:22px}
+.power-content h2 {font:600 32px var(--pixel);margin:0}
+.power-content p {margin:8px 0 20px}
+.power-actions {justify-content:flex-end}
+.off-mark span {background:#181a31}
+@media(max-width:1050px){.availability{display:none}}
+@media(max-width:620px){
+  .power-button {min-width:32px;height:32px;padding:5px;justify-content:center}
+  .power-button span {display:none}
+  .system-actions {gap:8px}
+}
+footer .availability {margin-left:auto}
+footer .power-button {flex:none}
+@media(min-width:681px) and (max-width:1050px){footer{padding-inline:12px;gap:6px}.taskbar{gap:2px}.taskbar a{padding:5px 7px}footer .power-button span{display:none}}
+@media(max-width:680px){footer{gap:4px}.taskbar{flex:1;min-width:0}.taskbar a{min-width:0;font-size:11px}.power-button{margin-right:3px;padding:5px}.power-button span{display:none}}
+
+/* A fresh desktop contains only shortcuts, wallpaper and the system taskbar. */
+.desktop.bare-desktop {position:relative;isolation:isolate;width:100%;display:block;margin:0;padding:18px;min-height:0}
+.bare-desktop .shortcuts {position:relative;display:grid;grid-auto-flow:column;grid-template-columns:repeat(2,84px);grid-template-rows:repeat(3,83px);justify-content:start;align-content:start;gap:8px 6px;padding:0;width:fit-content}
+.bare-desktop .shortcut {width:84px;height:83px;gap:4px;padding:5px;font:600 16px/1.1 var(--pixel);border-radius:3px}
+.bare-desktop .shortcut .app-icon {width:45px;height:45px}
+.wallpaper-art {position:absolute;z-index:-1;left:54%;top:49%;width:min(47vw,540px);translate:-50% -50%;transform:translate(var(--dx,0),var(--dy,0));pointer-events:none;image-rendering:pixelated}
+.real-photo {image-rendering:pixelated}
+footer .power-button {margin-left:auto}
+@media(max-width:680px) {
+  .desktop.bare-desktop {padding:12px 7px}
+  .bare-desktop .shortcuts {grid-auto-flow:row;grid-template-columns:70px;grid-template-rows:none;gap:2px}
+  .bare-desktop .shortcut {width:70px;height:67px;font-size:14px}
+  .bare-desktop .shortcut .app-icon {width:36px;height:36px}
+  .wallpaper-art {left:61%;width:68vw}
+}
+
+/* The same audio preference is available before startup and throughout the desktop. */
+.sound-button {display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:none;color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:5px 8px;font:600 15px var(--pixel)}
+.sound-button .mute-x,.sound-button[aria-pressed="false"] .waves {display:none}
+.sound-button[aria-pressed="false"] .mute-x {display:block}
+footer .sound-button {margin-left:auto}
+footer .power-button {margin-left:0}
+.boot-controls {display:flex;justify-content:center;align-items:center;gap:8px}
+.boot .boot-controls button {margin:0;padding:8px 12px;font:600 16px var(--pixel);text-decoration:none;color:var(--ink);border:2px solid var(--paper)}
+.boot #start-boot {background:var(--butter);box-shadow:2px 2px #0a0c21}
+.boot .sound-button {background:transparent;color:var(--paper)!important}
+@media(max-width:680px){
+  footer .sound-button {width:29px;padding:5px 2px;height:32px}
+  footer .sound-state {display:none}
+}
+
+/* Right-click options share the window chrome and the pixel-hand cursor. */
+#desktop-menu {position:fixed;z-index:50;min-width:175px;max-width:calc(100vw - 10px);max-height:calc(100dvh - 10px);overflow:auto;padding:4px;border:2px solid var(--ink);background:var(--paper);box-shadow:inset 1px 1px white,3px 3px var(--ink)}
+#desktop-menu button {width:100%;display:flex;align-items:center;gap:8px;padding:6px 9px;border:0;background:transparent;color:var(--ink);text-align:left;font:16px/1.25 var(--pixel)}
+#desktop-menu button span {width:18px;text-align:center}
+#desktop-menu button:focus,#desktop-menu button:hover {background:var(--bar);color:var(--paper);outline:0}
+#desktop-menu button[aria-checked="false"] span {visibility:hidden}
+#desktop-menu hr {border:0;border-top:1px solid var(--shade);margin:3px 4px}
+.bare-desktop {-webkit-touch-callout:none;user-select:none}
+
+/* Landscape pixel art is scaled as a full-bleed wallpaper; the classic PC is a centered sprite. */
+.bare-desktop[data-wallpaper]:not([data-wallpaper="classic"]) {overflow:hidden}
+.bare-desktop[data-wallpaper]:not([data-wallpaper="classic"]) .wallpaper-art {inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;translate:none;transform:none}
+.bare-desktop[data-wallpaper]:not([data-wallpaper="classic"]) .shortcut span {background:#20203be8;color:var(--paper);padding:1px 5px}
+.bare-desktop[data-wallpaper]:not([data-wallpaper="classic"]) .shortcut:hover {background:#fff0bd91}
+dialog.settings-window,dialog.gallery-window {background:var(--paper);color:var(--ink);width:min(540px,94vw);max-height:90dvh;margin:auto;padding:4px;overflow:auto}
+dialog.gallery-window {width:min(1040px,95vw)}
+.settings-window .caption,.gallery-window .caption {justify-content:space-between;align-items:center}
+.settings-window h2,.gallery-window h2 {font:600 clamp(17px,2.6vw,23px)/1.2 var(--pixel);margin:0}
+.picker-body {padding:clamp(12px,2vw,22px)}
+#wallpaper-options {display:grid;grid-template-columns:1fr 1fr;gap:12px;border:0;padding:0;margin:0;min-width:0}
+#wallpaper-options label {position:relative;display:block;background:#fffdf5;border:2px solid var(--ink);font:600 17px var(--pixel);padding:5px 5px 7px}
+#wallpaper-options label:has(:checked) {background:var(--butter);box-shadow:2px 2px var(--ink)}
+#wallpaper-options label:focus-within {outline:3px dashed #923c30;outline-offset:2px}
+#wallpaper-options input {position:absolute;right:10px;bottom:9px;width:15px;height:15px;margin:0;accent-color:var(--ink)}
+#wallpaper-options img {display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:5px;image-rendering:pixelated}
+#wallpaper-options img[src$=".svg"] {object-fit:contain;background:var(--butter)}
+.picker-footer {display:flex;justify-content:flex-end;gap:8px;margin-top:15px}
+@media(max-width:400px) {#wallpaper-options {gap:7px}#wallpaper-options label {font-size:14px}}
+.project-gallery {display:grid;gap:8px;align-content:start;min-width:0}
+.project-gallery.multiple {grid-template-columns:repeat(2,minmax(0,1fr))}
+.project-gallery button {display:grid;gap:5px;width:100%;text-align:left;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:4px;font:14px var(--body)}
+.project-gallery button:hover {background:#ffedb3}
+.project-gallery img {display:block;width:100%;height:auto;object-fit:contain}
+.gallery-window figure {margin:0;padding:12px}
+#gallery-full {display:block;width:100%;height:auto;max-height:66dvh;object-fit:contain;background:#242239}
+#gallery-caption {padding-top:9px;font:16px var(--body)}
+#gallery-controls {display:flex;justify-content:space-between;padding:0 12px 12px}

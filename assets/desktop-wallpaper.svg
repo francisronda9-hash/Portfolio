@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="dots" width="3" height="3" patternUnits="userSpaceOnUse"><path fill="#8b694c" d="M0 0h1v1H0z"/></pattern>
+    <pattern id="keys" width="7" height="6" patternUnits="userSpaceOnUse"><path fill="#615776" d="M0 1h5v4H0z"/><path fill="#fff1d0" d="M0 0h4v2H0z"/></pattern>
+  </defs>
+  <path fill="url(#dots)" d="m20 149 101-33 101 33-125 33z"/>
+  <g stroke="#272442" stroke-width="2.2" stroke-linejoin="bevel">
+    <path fill="#e6b984" d="m73 111 65-15 42 13v17l-64 21-43-17z"/>
+    <path fill="#fff1cf" d="m73 111 66-18 41 16-65 21z"/>
+    <path fill="#b58674" d="m115 130 65-21v17l-65 21z"/>
+    <path fill="#c9a690" d="m90 98 56-13 13 8v14l-55 16-14-7z"/>
+    <path fill="#fff2cf" d="m65 41 59-16 52 10 2 67-66 20-47-12z"/>
+    <path fill="#d3af98" d="m124 49 52-14 2 67-53 16z"/>
+    <path fill="#fff2cf" d="m65 41 58-17 53 11-53 15z"/>
+    <path fill="#e7cbad" d="m66 41 57 9 2 68-60-10z"/>
+    <path fill="#8b8098" d="m71 48 46 7 1 48-47-7z"/>
+    <path fill="#323657" d="m75 52 37 6 1 38-38-6z"/>
+    <path fill="#535b83" stroke="none" d="m77 54 33 6v4l-29-4v23l-4-1z"/>
+    <path fill="#ffdf9b" stroke="none" d="M84 66h4v6h-4zm16 2h4v6h-4zM86 77h4v3l9 1v-3h3v5l-4 2-9-2-3-2z"/>
+    <path fill="#f8846d" d="m111 108 5 1v3l-5-1z"/>
+    <path fill="#b29c99" stroke="none" d="m133 59 33-10v3l-33 10zm0 6 33-10v3l-33 10zm0 6 33-10v3l-33 10zm0 6 33-10v3l-33 10z"/>
+    <path fill="#312d4a" stroke="none" d="m125 131 35-11v3l-35 11z"/>
+    <path fill="#f2c99c" d="m38 139 65 13 27-12v8l-27 14-65-14z"/>
+    <path fill="#ffeccd" d="m38 139 29-16 64 13-28 17z"/>
+    <path fill="url(#keys)" d="m48 138 21-11 50 10-20 11z" stroke="none"/>
+    <path fill="none" d="m164 131 12 4 7 5-2 5-10 3"/>
+    <path fill="#f2d4ab" d="m150 150 13-6 11 2 3 4-15 8-12-4z"/>
+    <path fill="none" d="m158 147 11 3"/>
+  </g>
+  <g fill="#e5684e"><path d="m47 50-9-8 3-3 9 9zm5-9-5-13 4-1 4 14zm-10 18-13-3 1-4 14 4z"/></g>
+</svg>

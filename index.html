@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1e2248"><meta name="description" content="Francis V. Ronda’s web and mobile application development portfolio."><title>Francis V. Ronda · Portfolio</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="css/style.css">
+<script defer src="js/config.js"></script><script defer src="js/data.js"></script><script defer src="js/sound.js"></script><script defer src="js/gallery.js"></script><script defer src="js/main.js"></script><script defer src="js/appearance.js"></script><script defer src="js/desktop-menu.js"></script><script defer src="js/skills.js"></script><script defer src="js/contact.js"></script></head>
+<body><a class="skip" href="#main">Skip to desktop</a>
+<main id="main" tabindex="-1" class="desktop bare-desktop">
+  <h1 class="sr-only">Francis V. Ronda’s portfolio desktop</h1>
+  <img class="wallpaper-art" src="assets/desktop-wallpaper.svg" alt="" aria-hidden="true">
+  <nav class="shortcuts" aria-label="Desktop apps"><a class="shortcut" href="#projects"><img class="app-icon" src="assets/app-projects.svg" alt=""><span>Work</span></a><a class="shortcut" href="#about"><img class="app-icon" src="assets/app-about.svg" alt=""><span>About</span></a><a class="shortcut" href="#skills"><img class="app-icon" src="assets/app-skills.svg" alt=""><span>Skills</span></a><a class="shortcut" href="#education"><img class="app-icon" src="assets/app-education.svg" alt=""><span>Education</span></a><a class="shortcut" href="#contact"><img class="app-icon" src="assets/app-contact.svg" alt=""><span>Contact</span></a></nav>
+</main>
+<div id="desktop-menu" role="menu" aria-label="Desktop options" hidden>
+  <button type="button" role="menuitem" data-command="open" hidden><span aria-hidden="true">▰</span><b>Open</b></button>
+  <button type="button" role="menuitem" data-command="refresh"><span aria-hidden="true">↻</span>Refresh</button>
+  <button type="button" role="menuitem" data-command="wallpaper"><span aria-hidden="true">▧</span>Change wallpaper…</button>
+  <button type="button" role="menuitemcheckbox" data-command="sound" aria-checked="true"><span aria-hidden="true">✓</span>Sound effects</button>
+  <hr role="separator">
+  <button type="button" role="menuitem" data-command="power"><span aria-hidden="true">⏻</span>Shut down…</button>
+</div>
+<span id="desktop-status" class="sr-only" role="status"></span>
+<div id="windows"><section class="window app-window" hidden id="app-projects" role="dialog" aria-labelledby="title-projects" tabindex="-1" data-app="projects">
+  <div class="caption app-title"><img class="app-icon" src="assets/app-projects.svg" alt=""><span id="title-projects">Work</span><span class="ridges" aria-hidden="true"></span>
+  <button class="chrome" type="button" data-action="minimize" aria-label="Minimize Work">−</button><button class="chrome maximize" type="button" data-action="maximize" aria-label="Maximize Work" aria-pressed="false">□</button><button class="chrome close" type="button" data-action="close" aria-label="Close Work">×</button></div>
+  <div class="scroller"><div class="reading-meter" aria-hidden="true"></div><div class="pages"><section id="view-projects" data-view="projects"><h2>Project folder</h2><p class="section-lead section-lead--small">
+                 A selection of web and mobile applications created through coursework, collaboration, and experimentation.
+              </p><div id="all-projects" class="library"></div></section><section id="detail" hidden></section></div></div></section><section class="window app-window" hidden id="app-about" role="dialog" aria-labelledby="title-about" tabindex="-1" data-app="about">
+  <div class="caption app-title"><img class="app-icon" src="assets/app-about.svg" alt=""><span id="title-about">About</span><span class="ridges" aria-hidden="true"></span>
+  <button class="chrome" type="button" data-action="minimize" aria-label="Minimize About">−</button><button class="chrome maximize" type="button" data-action="maximize" aria-label="Maximize About" aria-pressed="false">□</button><button class="chrome close" type="button" data-action="close" aria-label="Close About">×</button></div>
+  <div class="scroller"><div class="reading-meter" aria-hidden="true"></div><div class="pages"><section id="view-about" data-view="about"><h2>About Francis</h2><p class="project-type">Francis V. Ronda · Fourth-year BSIT student · Open to opportunities</p><div class="bio-layout"><img width="208" height="208" class="real-photo" src="assets/portrait.webp" alt="Pixel-art portrait of Francis V. Ronda"><div><p>An Information Technology student specializing in Web and Mobile Application Development. I build practical, thoughtful digital experiences.</p><p class="section-lead">
+                 I'm an Information Technology student majoring in Web and Mobile Application Development. I enjoy creating functional, user-friendly applications that solve real problems.
+              </p><p class="section-copy">
+                 From planning interfaces to building complete systems, I approach every project as a chance to sharpen my skills, work with others, and learn something new.
+              </p></div></div><div class="values-grid">
+            <article class="value-card reveal">
+              <span class="value-icon">⌘</span>
+              <h3>
+                 Problem Solver
+              </h3>
+              <p>
+                 I enjoy finding solutions and turning ideas into working applications.
+              </p>
+            </article>
+            <article class="value-card reveal" style="--delay: .07s">
+              <span class="value-icon">✧</span>
+              <h3>
+                 Eager to Learn
+              </h3>
+              <p>
+                 Always open to new technologies, ideas, and challenges.
+              </p>
+            </article>
+            <article class="value-card reveal" style="--delay: .14s">
+              <span class="value-icon">♧</span>
+              <h3>
+                 Team Player
+              </h3>
+              <p>
+                 I value collaboration, clear communication, and shared progress.
+              </p>
+            </article>
+            <article class="value-card reveal" style="--delay: .21s">
+              <span class="value-icon">◎</span>
+              <h3>
+                 Goal Oriented
+              </h3>
+              <p>
+                 Focused on continual growth, quality, and improvement.
+              </p>
+            </article>
+          </div><p>Dedicated · Curious · Adaptable · Team player</p><a class="btn coral" href="assets/resume.pdf" download>Download CV ↓</a> <a class="btn" href="#projects">Explore my projects →</a></section></div></div></section><section class="window app-window" hidden id="app-skills" role="dialog" aria-labelledby="title-skills" tabindex="-1" data-app="skills">
+  <div class="caption app-title"><img class="app-icon" src="assets/app-skills.svg" alt=""><span id="title-skills">Skills</span><span class="ridges" aria-hidden="true"></span>
+  <button class="chrome" type="button" data-action="minimize" aria-label="Minimize Skills">−</button><button class="chrome maximize" type="button" data-action="maximize" aria-label="Maximize Skills" aria-pressed="false">□</button><button class="chrome close" type="button" data-action="close" aria-label="Close Skills">×</button></div>
+  <div class="scroller"><div class="reading-meter" aria-hidden="true"></div><div class="pages"><section id="view-skills" data-view="skills"><h2>Technical skills</h2><p class="section-lead section-lead--small">
+               Technologies and tools I've explored through academic projects, personal learning, and hands-on development.
+            </p><div class="skills-rows">
+            <article class="skill-group reveal">
+              <button class="skill-group-title" type="button" aria-controls="languages-panel" aria-expanded="true">
+              <span>
+                 Programming languages
+              </span>
+              <span class="skill-group-meta">01 <span class="skill-chevron" aria-hidden="true">⌄</span></span></button>
+              <div class="skill-group-body" id="languages-panel">
+                <div class="skills-list" id="languages-list">
+                </div>
+              </div>
+            </article>
+            <article class="skill-group reveal">
+              <button class="skill-group-title" type="button" aria-controls="frameworks-panel" aria-expanded="true">
+              <span>
+                 Frameworks &amp; libraries
+              </span>
+              <span class="skill-group-meta">02 <span class="skill-chevron" aria-hidden="true">⌄</span></span></button>
+              <div class="skill-group-body" id="frameworks-panel">
+                <div class="skills-list" id="frameworks-list">
+                </div>
+              </div>
+            </article>
+            <article class="skill-group reveal">
+              <button class="skill-group-title" type="button" aria-controls="databases-panel" aria-expanded="true">
+              <span>
+                 Databases &amp; services
+              </span>
+              <span class="skill-group-meta">03 <span class="skill-chevron" aria-hidden="true">⌄</span></span></button>
+              <div class="skill-group-body" id="databases-panel">
+                <div class="skills-list" id="databases-list">
+                </div>
+              </div>
+            </article>
+            <article class="skill-group reveal">
+              <button class="skill-group-title" type="button" aria-controls="tools-panel" aria-expanded="true">
+              <span>
+                 Tools &amp; platforms
+              </span>
+              <span class="skill-group-meta">04 <span class="skill-chevron" aria-hidden="true">⌄</span></span></button>
+              <div class="skill-group-body" id="tools-panel">
+                <div class="skills-list" id="tools-list">
+                </div>
+              </div>
+            </article>
+          </div><div class="skill-spotlight reveal" id="skill-spotlight" tabindex="-1" aria-live="polite">
+            <div class="skill-spotlight-visual" aria-hidden="true">
+              <span class="skill-spotlight-mark" id="skill-spotlight-mark">&lt;/&gt;</span>
+              <span class="skill-spotlight-ring"></span>
+            </div>
+            <div class="skill-spotlight-content">
+              <p class="eyebrow" id="skill-spotlight-category">EXPLORE MY TOOLKIT</p>
+              <h3 id="skill-spotlight-name">Select a skill to explore</h3>
+              <p id="skill-spotlight-description">Click any skill above to see more about that technology. This panel will update and gently scroll into view.</p>
+              <a class="text-link" href="#projects">See featured projects <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="skill-spotlight-index" aria-hidden="true">TECH<br>SPOTLIGHT</div>
+          </div><p class="skills-footnote reveal">
+            <span class="status-pulse"></span> Still learning, still building — and that's the exciting part.
+          </p></section></div></div></section><section class="window app-window" hidden id="app-education" role="dialog" aria-labelledby="title-education" tabindex="-1" data-app="education">
+  <div class="caption app-title"><img class="app-icon" src="assets/app-education.svg" alt=""><span id="title-education">Education</span><span class="ridges" aria-hidden="true"></span>
+  <button class="chrome" type="button" data-action="minimize" aria-label="Minimize Education">−</button><button class="chrome maximize" type="button" data-action="maximize" aria-label="Maximize Education" aria-pressed="false">□</button><button class="chrome close" type="button" data-action="close" aria-label="Close Education">×</button></div>
+  <div class="scroller"><div class="reading-meter" aria-hidden="true"></div><div class="pages"><section id="view-education" data-view="education"><h2>Education &amp; experience</h2><p class="section-lead section-lead--small">
+               Building a foundation in technology through education, teamwork, and real-world application projects.
+            </p><div class="timeline">
+            <div class="timeline-heading reveal">
+               EDUCATION
+            </div>
+            <article class="timeline-card reveal">
+              <span class="timeline-dot"></span>
+              <div class="timeline-symbol timeline-symbol--school">
+                <img class="school-seal-image" src="assets/mseuf-logo.png" alt="Seal of Manuel S. Enverga University Foundation" width="88" height="88" loading="lazy">
+              </div>
+              <div class="timeline-body">
+                <div class="timeline-card-head">
+                  <h3>
+                     Manuel S. Enverga University Foundation
+                  </h3>
+                  <span class="time-badge">Current</span>
+                </div>
+                <p class="timeline-location">
+                  Lucena City, Quezon · College of Computing and Multimedia Studies
+                </p>
+                <p>
+                   Bachelor of Science in Information Technology<br><strong>Major in Web and Mobile Application Development</strong>
+                </p>
+              </div>
+            </article>
+            <div class="timeline-heading timeline-heading--second reveal">
+               EXPERIENCE &amp; GROWTH
+            </div>
+            <article class="timeline-card reveal">
+              <span class="timeline-dot"></span>
+              <div class="timeline-symbol">
+                &lt;/&gt;
+              </div>
+              <div class="timeline-body">
+                <h3>
+                   Academic Software Projects
+                </h3>
+                <p>
+                   Developed web and mobile applications involving authentication, databases, responsive interfaces, and backend development.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-card reveal">
+              <span class="timeline-dot"></span>
+              <div class="timeline-symbol">
+                 ♧
+              </div>
+              <div class="timeline-body">
+                <h3>
+                   Collaborative Development
+                </h3>
+                <p>
+                   Worked with teammates on project planning, implementation, testing, and documentation.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-card reveal">
+              <span class="timeline-dot"></span>
+              <div class="timeline-symbol">
+                 ↗
+              </div>
+              <div class="timeline-body">
+                <h3>
+                   Continuous Learning
+                </h3>
+                <p>
+                   Strengthening technical skills through experimentation, practice, and new programming challenges.
+                </p>
+              </div>
+            </article>
+          </div></section></div></div></section><section class="window app-window" hidden id="app-contact" role="dialog" aria-labelledby="title-contact" tabindex="-1" data-app="contact">
+  <div class="caption app-title"><img class="app-icon" src="assets/app-contact.svg" alt=""><span id="title-contact">Contact</span><span class="ridges" aria-hidden="true"></span>
+  <button class="chrome" type="button" data-action="minimize" aria-label="Minimize Contact">−</button><button class="chrome maximize" type="button" data-action="maximize" aria-label="Maximize Contact" aria-pressed="false">□</button><button class="chrome close" type="button" data-action="close" aria-label="Close Contact">×</button></div>
+  <div class="scroller"><div class="reading-meter" aria-hidden="true"></div><div class="pages"><section id="view-contact" data-view="contact"><h2>Let’s work together.</h2><p class="section-lead section-lead--small">
+               Open to internship opportunities, collaborations, and interesting conversations. Have something in mind? Reach out!
+            </p><div class="contact-grid">
+            <aside class="contact-details reveal">
+              <div class="contact-item">
+                <span class="contact-icon">✉</span>
+                <div>
+                  <span>Email</span>
+                  <p>
+                    <a class="contact-link" data-contact-email href="mailto:francisronda9@gmail.com">francisronda9@gmail.com</a>
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">⌁</span>
+                <div>
+                  <span>Location</span>
+                  <p>
+                     Lucena City, Quezon, Philippines
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">⌘</span>
+                <div>
+                  <span>GitHub</span>
+                  <p>
+                    <a class="contact-link" data-contact-github href="https://github.com/francisronda9-hash" target="_blank" rel="noopener noreferrer">github.com/francisronda9-hash</a>
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">in</span>
+                <div>
+                  <span>LinkedIn</span>
+                  <p>
+                    <a class="contact-link" data-contact-linkedin href="https://www.linkedin.com/in/francis-ronda-0530a9422/" target="_blank" rel="noopener noreferrer">linkedin.com/in/francis-ronda-0530a9422/</a>
+                  </p>
+                </div>
+              </div>
+              <div class="contact-saying">
+                 “Great ideas are better when built together.”
+              </div>
+            </aside>
+            <form class="contact-form reveal" id="contact-form" style="--delay: .12s">
+              <div class="form-row">
+                <label for="contact-name">Name</label><input id="contact-name" name="name" type="text" placeholder="Your name" required maxlength="100" autocomplete="name">
+              </div>
+              <div class="form-row">
+                <label for="contact-email">Email</label><input id="contact-email" name="email" type="email" placeholder="you@example.com" required maxlength="200" autocomplete="email">
+              </div>
+              <div class="form-row">
+                <label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="6" placeholder="Tell me about your idea..." required maxlength="4000"></textarea>
+              </div>
+              <p class="form-helper">
+                 This form uses your email app. No message is saved on this website.
+              </p>
+              <button class="btn btn--lime btn--submit" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+            </form>
+          </div></section></div></div></section></div>
+<footer><nav class="taskbar" aria-label="Taskbar"><a class="desktop-task" href="#home" aria-label="Show desktop"><b>FR</b><span>Desktop</span></a><a class="task" data-app="projects" href="#projects"><img class="app-icon" src="assets/app-projects.svg" alt=""><span>Work</span></a><a class="task" data-app="about" href="#about"><img class="app-icon" src="assets/app-about.svg" alt=""><span>About</span></a><a class="task" data-app="skills" href="#skills"><img class="app-icon" src="assets/app-skills.svg" alt=""><span>Skills</span></a><a class="task" data-app="education" href="#education"><img class="app-icon" src="assets/app-education.svg" alt=""><span>Education</span></a><a class="task" data-app="contact" href="#contact"><img class="app-icon" src="assets/app-contact.svg" alt=""><span>Contact</span></a></nav><button type="button" class="sound-button" data-sound-toggle aria-label="Sound effects" aria-pressed="true"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8h3l4-4v12l-4-4H2z" fill="currentColor"/><path class="waves" d="M12 7q3 3 0 6m3-9q6 6 0 12"/><path class="mute-x" d="m12 7 6 6m0-6-6 6"/></svg><span class="sound-state">On</span></button><button class="power-button" id="shutdown" type="button" aria-label="Shut down desktop" title="Shut down desktop"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M10 1v9m-4-6a7 7 0 1 0 8 0"/></svg><span>Shut down</span></button></footer>
+<div class="cursor-ring" aria-hidden="true"></div><dialog class="boot" id="boot" aria-labelledby="boot-title">
+<div class="boot-console"><div class="boot-mark" aria-hidden="true"><span>•‿•</span></div>
+<h2 id="boot-title">Francis OS<span>.</span></h2><p id="boot-status" aria-live="polite">Ready to boot</p><div class="boot-track" hidden aria-hidden="true"><i></i></div>
+<div class="boot-controls"><button id="start-boot" autofocus type="button">Power on →</button><button type="button" class="sound-button" data-sound-toggle aria-label="Sound effects" aria-pressed="true"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8h3l4-4v12l-4-4H2z" fill="currentColor"/><path class="waves" d="M12 7q3 3 0 6m3-9q6 6 0 12"/><path class="mute-x" d="m12 7 6 6m0-6-6 6"/></svg><span class="sound-state">On</span></button></div><button id="skip-boot" type="button">Skip intro →</button></div></dialog><dialog id="power-confirm" class="window power-confirm" aria-labelledby="power-title"><div class="caption">Power</div><div class="power-content"><h2 id="power-title">Shut down?</h2><p>This will close your portfolio desktop.</p><div class="power-actions"><button type="button" class="btn" id="keep-working" autofocus>Cancel</button><button type="button" class="btn coral" id="confirm-shutdown">Shut down</button></div></div></dialog>
+<dialog id="power-off" class="boot" aria-labelledby="off-title"><div class="boot-console"><div class="boot-mark off-mark" aria-hidden="true"><span></span></div><h2 id="off-title">Powered off<span>.</span></h2><p>You can now close this tab.</p><button id="restart" type="button">Power on →</button></div></dialog><dialog class="window settings-window" id="wallpaper-picker" aria-labelledby="wallpaper-title">
+  <div class="caption"><h2 id="wallpaper-title">Change wallpaper</h2><form method="dialog"><button class="chrome close" aria-label="Close wallpaper settings">×</button></form></div>
+  <div class="picker-body"><fieldset id="wallpaper-options"><legend class="sr-only">Desktop wallpaper</legend></fieldset>
+  <form method="dialog" class="picker-footer"><button class="btn coral">Done</button></form></div>
+</dialog>
+<dialog class="window gallery-window" id="image-viewer" aria-labelledby="gallery-title">
+  <div class="caption"><h2 id="gallery-title">Project images</h2><form method="dialog"><button class="chrome close" aria-label="Close image">×</button></form></div>
+  <figure><img id="gallery-full" alt=""><figcaption aria-live="polite" id="gallery-caption"></figcaption></figure>
+  <div id="gallery-controls" hidden><button class="btn" id="gallery-prev" type="button">← Previous</button><button class="btn" id="gallery-next" type="button">Next →</button></div>
+</dialog></body></html>
